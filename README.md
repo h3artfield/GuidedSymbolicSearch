@@ -1,48 +1,73 @@
 # GuidedSymbolicSearch
 
-Guided symbolic rewriting and planning experiments, including:
+A research repo for testing guided symbolic rewrite search.
 
-- EML rewrite GPS
-- lookahead and beam/MCTS planning
-- lens induction and distillation
-- strict holdout + transfer audits
-- Streamlit UI for interactive rewrite guidance
+## Abstract
+
+This repository investigates whether symbolic rewrite search can be improved by learned
+path-value signals. Early static lens ranking was not sufficient: it was prone to false
+pruning and poor transfer. The strongest result came from using lookahead planning/MCTS
+to generate successful rollout traces, then distilling those traces into a value model.
+
+Current evidence supports a limited claim: rollout-distilled value lenses can improve
+within-distribution symbolic rewrite planning and reduce compute relative to random rollout
+search. The evidence does not yet support a universal domain-independent symbolic navigator;
+blind-domain transfer remains weak.
+
+## Current Status
+
+The strongest surviving result is:
+
+> Static feature lenses are not enough for hard symbolic search, but lookahead planning
+> and rollout-distilled value lenses can improve within-distribution rewrite planning.
+
+### Confirmed Findings
+
+- Greedy/static lens ranking is fragile.
+- MCTS/lookahead planning improves over static ranking.
+- Rollout-distilled value lenses can match random MCTS on related tasks with lower compute.
+- Strict task holdout survives.
+- Blind-domain transfer is not solved.
+- Topology-only transfer is asymmetric and does not yet prove a universal structural navigator.
+
+### Rejected or Downgraded Claims
+
+- This is not a universal symbolic-search solver.
+- This is not proof of EML becoming intelligence.
+- This does not yet show domain-independent symbolic navigation.
+
+## One-Sentence Identity
+
+GuidedSymbolicSearch is an experimental framework for testing path-aware symbolic rewrite
+planning, with the strongest current evidence supporting rollout-distilled value lenses
+within related task distributions, not universal cross-domain symbolic navigation.
+
+## Core Scripts (Current)
+
+- `run_lavi_symbolic_planning.py`
+- `run_rollout_distilled_value_lens.py`
+- `run_topology_only_value_lens.py`
+- `run_candidate_generation_bottleneck_analysis.py`
+- `run_lens_beam_failure_mechanism_replay.py`
+- `run_boolean_rewrite_gps_benchmark.py`
+- `run_frugal_polynomial_gps_benchmark_hard.py`
 
 ## Streamlit App
 
-This repo includes a Streamlit Cloud entrypoint:
+Deployable entrypoint:
 
-- `streamlit_app.py` (deployment main file)
-- app implementation in `eml_rewrite_gps_app.py`
+- `streamlit_app.py` (main file for Streamlit Cloud)
+- implementation in `eml_rewrite_gps_app.py`
+- live app: [https://guidedsymbolicsearch-xdobme2bvujwct7b6ehwb.streamlit.app](https://guidedsymbolicsearch-xdobme2bvujwct7b6ehwb.streamlit.app)
 
 ### Deploy on Streamlit Community Cloud
 
-1. Push this project to your GitHub repo.
-2. In Streamlit Cloud, create app with:
-   - **Repository:** `h3artfield/GuidedSymbolicSearch`
-   - **Branch:** `main` (not `master`)
-   - **Main file path:** `streamlit_app.py`
-3. Deploy.
+1. Select repo: `h3artfield/GuidedSymbolicSearch`
+2. Select branch: `main`
+3. Main file path: `streamlit_app.py`
+4. Click deploy.
 
-If deploy fails because file/branch does not exist, confirm the latest commit containing `streamlit_app.py` is pushed to `main`.
+## Fast Reproduction
 
-## Local Run
-
-```bash
-pip install -r requirements.txt
-streamlit run streamlit_app.py
-```
-
-## Project Structure
-
-- `eml_rewrite_gps.py` - core GPS analysis
-- `eml_rewrite_gps_lookahead.py` - lookahead ranking
-- `eml_rewrite_gps_app.py` - Streamlit UI logic
-- `run_*.py` - experiment runners and benchmarks
-- `phase*_outputs/` - generated experiment artifacts
-
-## Reproducibility Notes
-
-Most scripts write outputs to `phase4_outputs/` with explicit CSV/JSON/MD artifacts.
-Use script-specific flags to control seeds, split modes, and compute budgets.
+See `REPRODUCE.md` for a minimal run path and expected outputs.
 

@@ -5,6 +5,9 @@ __pycache__/
 *.pyo
 *.pyd
 .DS_Store
-phase2_outputs/
-phase3_outputs/
-phase4_outputs/
+# Generated artifacts (default ignore); keep a curated subset.
+phase*_outputs/**
+!phase4_outputs/rollout_distilled_value_lens_holdout/holdout_results.json
+!phase4_outputs/topology_only_value_lens/topology_only_results.json
+!phase4_outputs/topology_only_value_lens/TOPOLOGY_ONLY_TRANSFER_AUDIT.md
+phase4_outputs/lavi_symbolic_planning/lavi_completed_blocks.jsonl

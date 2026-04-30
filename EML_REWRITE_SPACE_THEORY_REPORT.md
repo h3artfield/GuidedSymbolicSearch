@@ -1,3 +1,9 @@
+# Historical / Exploratory Report
+
+This report predates later benchmark corrections and stricter holdout transfer audits.
+Do not treat the claims here as current project conclusions. See `README.md`,
+`RESULTS_SUMMARY.md`, and `CLAIMS.md` for current status.
+
 # EML Rewrite-Space Theory (Consolidated Phase 1 + Phase 2)
 
 ## Abstract

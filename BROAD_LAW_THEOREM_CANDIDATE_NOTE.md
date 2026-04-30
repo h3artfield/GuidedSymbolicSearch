@@ -1,3 +1,9 @@
+# Historical / Exploratory Note
+
+This note predates later benchmark corrections and stricter holdout transfer audits.
+Do not treat the claims here as current project conclusions. See `README.md`,
+`RESULTS_SUMMARY.md`, and `CLAIMS.md` for current status.
+
 # Broad Law Theorem-Candidate Note
 
 ## (1) Minimal core = A1 + A4
