@@ -3,3 +3,6 @@ phase3_outputs/exemplar_based_explanations/exemplar_similarity_scores.csv filter
 phase3_outputs/terminal_explanation_precision_gate/terminal_explanation_gate_features.csv filter=lfs diff=lfs merge=lfs -text
 phase3_outputs/v6_explanation_validation/v6_explanation_assignments.csv filter=lfs diff=lfs merge=lfs -text
 phase3_outputs/lookahead_trajectory_motif_mining/trajectory_motif_features.csv filter=lfs diff=lfs merge=lfs -text
+phase2_outputs/** filter=lfs diff=lfs merge=lfs -text
+phase3_outputs/** filter=lfs diff=lfs merge=lfs -text
+phase4_outputs/** filter=lfs diff=lfs merge=lfs -text
