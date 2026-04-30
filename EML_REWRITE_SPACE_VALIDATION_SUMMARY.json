@@ -1,0 +1,61 @@
+{
+  "phase": "EML rewrite-space mapping phase 2",
+  "wider_deeper_run_config": {
+    "beam_width": 60,
+    "max_extra_steps": {
+      "two_endpoint": 5,
+      "heldout_novelty": 5,
+      "schema_novelty": 5,
+      "new_attractor_discovery": 6,
+      "novelty_validation": 6
+    },
+    "min_layer": {
+      "new_attractor_discovery": 10,
+      "novelty_validation": 10
+    }
+  },
+  "checks": {
+    "basin_count_remains_h1_plus_r1_to_r5": true,
+    "canonical_contraction_metrics_stable": true,
+    "novelty_attractors_still_fail_robustness": true,
+    "h1_r_objective_separation_persists": true
+  },
+  "metrics": {
+    "two_endpoint_starts_tested": 280,
+    "heldout_starts_used": 120,
+    "heldout_deeper_starts_used": 75,
+    "fresh_validation_pool_size": 38,
+    "canonical_exact_h1_rate": 0.2392857142857143,
+    "readable_exact_h1_rate": 0.0,
+    "convergence_hhi": {
+      "baseline": 0.15250000000000005,
+      "canonical": 0.21430555555555558
+    },
+    "effective_clusters": {
+      "baseline": 6.557377049180325,
+      "canonical": 4.6662346079066745
+    },
+    "top_cluster_share": {
+      "baseline": 0.2,
+      "canonical": 0.4166666666666667
+    },
+    "robust_novelty": {
+      "attractors": 0,
+      "schemas": 0
+    },
+    "readable_cluster_counts": {
+      "R1": 72,
+      "R2": 30,
+      "R3": 29,
+      "R4": 28,
+      "R5": 27
+    }
+  },
+  "artifact_paths": {
+    "mapping_phase2_md": "EML_REWRITE_SPACE_MAPPING_PHASE2.md",
+    "basin_ledger_json": "mechanization/certificates/eml_basin_ledger_certificate.json",
+    "basin_ledger_md": "mechanization/certificates/eml_basin_ledger.md",
+    "lean_geometry_stub_module": "mechanization/RewriteSpaceGeometryStubs.lean",
+    "validation_summary_md": "EML_REWRITE_SPACE_VALIDATION_SUMMARY.md"
+  }
+}

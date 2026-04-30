@@ -1,0 +1,9 @@
+{"plugins": [],
+ "package": "broadlaw_mechanization",
+ "options": {},
+ "name": "BroadLawKernel",
+ "isModule": false,
+ "importArts":
+ {"EmpiricalCertificateData":
+  ["C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean\\EmpiricalCertificateData.olean"]},
+ "dynlibs": []}

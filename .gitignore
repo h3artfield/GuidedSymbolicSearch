@@ -1,0 +1,10 @@
+.idea/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+phase2_outputs/
+phase3_outputs/
+phase4_outputs/

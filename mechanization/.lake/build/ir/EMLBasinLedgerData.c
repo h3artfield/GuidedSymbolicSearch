@@ -1,0 +1,303 @@
+// Lean compiler output
+// Module: EMLBasinLedgerData
+// Imports: public import Init public meta import Init
+#include <lean/lean.h>
+#if defined(__clang__)
+#pragma clang diagnostic ignored "-Wunused-parameter"
+#pragma clang diagnostic ignored "-Wunused-label"
+#elif defined(__GNUC__) && !defined(__CLANG__)
+#pragma GCC diagnostic ignored "-Wunused-parameter"
+#pragma GCC diagnostic ignored "-Wunused-label"
+#pragma GCC diagnostic ignored "-Wunused-but-set-variable"
+#endif
+#ifdef __cplusplus
+extern "C" {
+#endif
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_startsTestedTwoEndpoint;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_heldoutStartsUsed;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_heldoutDeeperStartsUsed;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_freshPoolSize;
+LEAN_EXPORT uint8_t lp_broadlaw__mechanization_EMLBasinLedgerData_h1BestCanonicalNotReadable;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalExactH1RateMilli;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_readableExactH1RateMilli;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_rClusterCount;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_r1Count;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_r2Count;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_r3Count;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_r4Count;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_r5Count;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_baselineHhiMilli;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalHhiMilli;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_baselineTopShareMilli;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalTopShareMilli;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_baselineEffectiveClustersMilli;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalEffectiveClustersMilli;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_robustAttractorsN;
+LEAN_EXPORT lean_object* lp_broadlaw__mechanization_EMLBasinLedgerData_robustSchemasN;
+LEAN_EXPORT uint8_t lp_broadlaw__mechanization_EMLBasinLedgerData_basinCountTargetMet;
+LEAN_EXPORT uint8_t lp_broadlaw__mechanization_EMLBasinLedgerData_contractionStableDirection;
+LEAN_EXPORT uint8_t lp_broadlaw__mechanization_EMLBasinLedgerData_noveltyStillNotRobust;
+LEAN_EXPORT uint8_t lp_broadlaw__mechanization_EMLBasinLedgerData_objectiveSeparationPersists;
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_startsTestedTwoEndpoint(void){
+_start:
+{
+lean_object* v___x_1_; 
+v___x_1_ = lean_unsigned_to_nat(280u);
+return v___x_1_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_heldoutStartsUsed(void){
+_start:
+{
+lean_object* v___x_2_; 
+v___x_2_ = lean_unsigned_to_nat(120u);
+return v___x_2_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_heldoutDeeperStartsUsed(void){
+_start:
+{
+lean_object* v___x_3_; 
+v___x_3_ = lean_unsigned_to_nat(75u);
+return v___x_3_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_freshPoolSize(void){
+_start:
+{
+lean_object* v___x_4_; 
+v___x_4_ = lean_unsigned_to_nat(38u);
+return v___x_4_;
+}
+}
+static uint8_t _init_lp_broadlaw__mechanization_EMLBasinLedgerData_h1BestCanonicalNotReadable(void){
+_start:
+{
+uint8_t v___x_5_; 
+v___x_5_ = 1;
+return v___x_5_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalExactH1RateMilli(void){
+_start:
+{
+lean_object* v___x_6_; 
+v___x_6_ = lean_unsigned_to_nat(239u);
+return v___x_6_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_readableExactH1RateMilli(void){
+_start:
+{
+lean_object* v___x_7_; 
+v___x_7_ = lean_unsigned_to_nat(0u);
+return v___x_7_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_rClusterCount(void){
+_start:
+{
+lean_object* v___x_8_; 
+v___x_8_ = lean_unsigned_to_nat(5u);
+return v___x_8_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_r1Count(void){
+_start:
+{
+lean_object* v___x_9_; 
+v___x_9_ = lean_unsigned_to_nat(72u);
+return v___x_9_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_r2Count(void){
+_start:
+{
+lean_object* v___x_10_; 
+v___x_10_ = lean_unsigned_to_nat(30u);
+return v___x_10_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_r3Count(void){
+_start:
+{
+lean_object* v___x_11_; 
+v___x_11_ = lean_unsigned_to_nat(29u);
+return v___x_11_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_r4Count(void){
+_start:
+{
+lean_object* v___x_12_; 
+v___x_12_ = lean_unsigned_to_nat(28u);
+return v___x_12_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_r5Count(void){
+_start:
+{
+lean_object* v___x_13_; 
+v___x_13_ = lean_unsigned_to_nat(27u);
+return v___x_13_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_baselineHhiMilli(void){
+_start:
+{
+lean_object* v___x_14_; 
+v___x_14_ = lean_unsigned_to_nat(153u);
+return v___x_14_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalHhiMilli(void){
+_start:
+{
+lean_object* v___x_15_; 
+v___x_15_ = lean_unsigned_to_nat(214u);
+return v___x_15_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_baselineTopShareMilli(void){
+_start:
+{
+lean_object* v___x_16_; 
+v___x_16_ = lean_unsigned_to_nat(200u);
+return v___x_16_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalTopShareMilli(void){
+_start:
+{
+lean_object* v___x_17_; 
+v___x_17_ = lean_unsigned_to_nat(417u);
+return v___x_17_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_baselineEffectiveClustersMilli(void){
+_start:
+{
+lean_object* v___x_18_; 
+v___x_18_ = lean_unsigned_to_nat(6557u);
+return v___x_18_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalEffectiveClustersMilli(void){
+_start:
+{
+lean_object* v___x_19_; 
+v___x_19_ = lean_unsigned_to_nat(4666u);
+return v___x_19_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_robustAttractorsN(void){
+_start:
+{
+lean_object* v___x_20_; 
+v___x_20_ = lean_unsigned_to_nat(0u);
+return v___x_20_;
+}
+}
+static lean_object* _init_lp_broadlaw__mechanization_EMLBasinLedgerData_robustSchemasN(void){
+_start:
+{
+lean_object* v___x_21_; 
+v___x_21_ = lean_unsigned_to_nat(0u);
+return v___x_21_;
+}
+}
+static uint8_t _init_lp_broadlaw__mechanization_EMLBasinLedgerData_basinCountTargetMet(void){
+_start:
+{
+uint8_t v___x_22_; 
+v___x_22_ = 1;
+return v___x_22_;
+}
+}
+static uint8_t _init_lp_broadlaw__mechanization_EMLBasinLedgerData_contractionStableDirection(void){
+_start:
+{
+uint8_t v___x_23_; 
+v___x_23_ = 1;
+return v___x_23_;
+}
+}
+static uint8_t _init_lp_broadlaw__mechanization_EMLBasinLedgerData_noveltyStillNotRobust(void){
+_start:
+{
+uint8_t v___x_24_; 
+v___x_24_ = 1;
+return v___x_24_;
+}
+}
+static uint8_t _init_lp_broadlaw__mechanization_EMLBasinLedgerData_objectiveSeparationPersists(void){
+_start:
+{
+uint8_t v___x_25_; 
+v___x_25_ = 1;
+return v___x_25_;
+}
+}
+lean_object* initialize_Init(uint8_t builtin);
+lean_object* initialize_Init(uint8_t builtin);
+static bool _G_initialized = false;
+LEAN_EXPORT lean_object* initialize_broadlaw__mechanization_EMLBasinLedgerData(uint8_t builtin) {
+lean_object * res;
+if (_G_initialized) return lean_io_result_mk_ok(lean_box(0));
+_G_initialized = true;
+res = initialize_Init(builtin);
+if (lean_io_result_is_error(res)) return res;
+lean_dec_ref(res);
+res = initialize_Init(builtin);
+if (lean_io_result_is_error(res)) return res;
+lean_dec_ref(res);
+lp_broadlaw__mechanization_EMLBasinLedgerData_startsTestedTwoEndpoint = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_startsTestedTwoEndpoint();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_startsTestedTwoEndpoint);
+lp_broadlaw__mechanization_EMLBasinLedgerData_heldoutStartsUsed = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_heldoutStartsUsed();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_heldoutStartsUsed);
+lp_broadlaw__mechanization_EMLBasinLedgerData_heldoutDeeperStartsUsed = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_heldoutDeeperStartsUsed();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_heldoutDeeperStartsUsed);
+lp_broadlaw__mechanization_EMLBasinLedgerData_freshPoolSize = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_freshPoolSize();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_freshPoolSize);
+lp_broadlaw__mechanization_EMLBasinLedgerData_h1BestCanonicalNotReadable = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_h1BestCanonicalNotReadable();
+lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalExactH1RateMilli = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalExactH1RateMilli();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalExactH1RateMilli);
+lp_broadlaw__mechanization_EMLBasinLedgerData_readableExactH1RateMilli = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_readableExactH1RateMilli();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_readableExactH1RateMilli);
+lp_broadlaw__mechanization_EMLBasinLedgerData_rClusterCount = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_rClusterCount();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_rClusterCount);
+lp_broadlaw__mechanization_EMLBasinLedgerData_r1Count = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_r1Count();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_r1Count);
+lp_broadlaw__mechanization_EMLBasinLedgerData_r2Count = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_r2Count();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_r2Count);
+lp_broadlaw__mechanization_EMLBasinLedgerData_r3Count = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_r3Count();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_r3Count);
+lp_broadlaw__mechanization_EMLBasinLedgerData_r4Count = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_r4Count();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_r4Count);
+lp_broadlaw__mechanization_EMLBasinLedgerData_r5Count = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_r5Count();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_r5Count);
+lp_broadlaw__mechanization_EMLBasinLedgerData_baselineHhiMilli = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_baselineHhiMilli();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_baselineHhiMilli);
+lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalHhiMilli = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalHhiMilli();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalHhiMilli);
+lp_broadlaw__mechanization_EMLBasinLedgerData_baselineTopShareMilli = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_baselineTopShareMilli();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_baselineTopShareMilli);
+lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalTopShareMilli = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalTopShareMilli();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalTopShareMilli);
+lp_broadlaw__mechanization_EMLBasinLedgerData_baselineEffectiveClustersMilli = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_baselineEffectiveClustersMilli();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_baselineEffectiveClustersMilli);
+lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalEffectiveClustersMilli = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalEffectiveClustersMilli();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_canonicalEffectiveClustersMilli);
+lp_broadlaw__mechanization_EMLBasinLedgerData_robustAttractorsN = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_robustAttractorsN();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_robustAttractorsN);
+lp_broadlaw__mechanization_EMLBasinLedgerData_robustSchemasN = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_robustSchemasN();
+lean_mark_persistent(lp_broadlaw__mechanization_EMLBasinLedgerData_robustSchemasN);
+lp_broadlaw__mechanization_EMLBasinLedgerData_basinCountTargetMet = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_basinCountTargetMet();
+lp_broadlaw__mechanization_EMLBasinLedgerData_contractionStableDirection = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_contractionStableDirection();
+lp_broadlaw__mechanization_EMLBasinLedgerData_noveltyStillNotRobust = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_noveltyStillNotRobust();
+lp_broadlaw__mechanization_EMLBasinLedgerData_objectiveSeparationPersists = _init_lp_broadlaw__mechanization_EMLBasinLedgerData_objectiveSeparationPersists();
+return lean_io_result_mk_ok(lean_box(0));
+}
+#ifdef __cplusplus
+}
+#endif

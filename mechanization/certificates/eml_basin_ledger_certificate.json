@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-04-24T05:27:24.113628+00:00",
+  "sources": {
+    "two_endpoint_json": {
+      "path": "C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\phase2_outputs\\family_h_two_endpoint_study_wider_deeper.json",
+      "sha256": "8e2bcf0a23e9e67b41fbaaf5717376c376bdbf60775e3f4837f293068a7684d2"
+    },
+    "heldout_novelty_json": {
+      "path": "C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\phase2_outputs\\heldout_novelty_search_wider_deeper.json",
+      "sha256": "4871957a8e81d418af59dfc249b083a3877952451219d88028574d7d0929eb5d"
+    },
+    "new_attractor_json": {
+      "path": "C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\phase2_outputs\\heldout_new_attractor_discovery_wider_deeper.json",
+      "sha256": "adf6dd3f785ecfff2ddfe8f2b0ccb46116d56b42edf48b32427d6e9623bffd48"
+    },
+    "novelty_validation_json": {
+      "path": "C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\phase2_outputs\\novelty_candidates_validation_wider_deeper.json",
+      "sha256": "d7f40bdb94f2126bb6df6875a3661b6f73c4ff5f6f5075881bd1cd04288a7899"
+    }
+  },
+  "membership_criteria": {
+    "H1": {
+      "family_label": "H1_exact",
+      "rule": "Exact H1 canonical family assignment from two-endpoint study."
+    },
+    "R_families": {
+      "cluster_ids": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "rule": "Cluster assignment in non_h1_high_readability_clusters from wider/deeper two-endpoint study."
+    }
+  },
+  "frozen_basins": {
+    "h1_best_quality_family": "H1_exact",
+    "r_cluster_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+    ],
+    "r_cluster_member_counts": {
+      "R1": 72,
+      "R2": 30,
+      "R3": 29,
+      "R4": 28,
+      "R5": 27
+    }
+  },
+  "recurrence_checks": {
+    "starts_tested_two_endpoint": 280,
+    "heldout_starts_used": 120,
+    "heldout_deeper_starts_used": 75,
+    "fresh_pool_size": 38
+  },
+  "objective_separation": {
+    "h1_best_canonical_not_readable": true,
+    "canonical_best_family_by_quality": "H1_exact",
+    "readable_best_family_by_quality": "H_other",
+    "canonical_exact_h1_rate": 0.2392857142857143,
+    "readable_exact_h1_rate": 0.0
+  },
+  "geometry_contraction": {
+    "baseline_hhi": 0.15250000000000005,
+    "canonical_hhi": 0.21430555555555558,
+    "baseline_effective_clusters": 6.557377049180325,
+    "canonical_effective_clusters": 4.6662346079066745,
+    "baseline_top_cluster_share": 0.2,
+    "canonical_top_cluster_share": 0.4166666666666667
+  },
+  "out_of_sample_validation_status": {
+    "robust_attractors_n": 0,
+    "robust_schemas_n": 0,
+    "stable_attractor_ids": [],
+    "stable_schema_ids": []
+  },
+  "phase2_checks": {
+    "basin_count_target_met_H1_plus_R1_to_R5": true,
+    "canonical_contraction_metrics_stable_direction": true,
+    "novelty_attractors_still_fail_robustness": true,
+    "h1_r_objective_separation_persists": true
+  }
+}

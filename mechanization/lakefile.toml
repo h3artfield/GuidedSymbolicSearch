@@ -1,0 +1,11 @@
+name = "broadlaw_mechanization"
+version = "0.1.0"
+defaultTargets = ["BroadlawMechanization"]
+
+[[lean_lib]]
+name = "BroadlawMechanization"
+roots = ["BroadlawMechanization", "BroadLawKernel", "EmpiricalCertificateData", "CertificateConsistency", "RewriteSemanticsExpMinusLog", "EMLBasinLedgerData", "RewriteSpaceGeometryStubs"]
+
+[[lean_exe]]
+name = "check-broadlaw"
+root = "Main"

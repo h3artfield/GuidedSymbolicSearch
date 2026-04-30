@@ -1,0 +1,456 @@
+{
+  "title": "Application demo: symbolic cleanup on softmax/log-likelihood-style expressions.",
+  "setup": {
+    "expression_family": "synthetic nested softmax/log-likelihood-style exp-log expressions",
+    "comparison": "baseline simplification vs baseline + broad-law compression",
+    "sample_size": 10
+  },
+  "baseline_rules": [
+    "log(exp(x)/y) -> x - log(y)",
+    "exp(log p - log q) -> p/q"
+  ],
+  "broad_law_rule": "P[a, P[(exp(u) - log(v)), w]] -> P[a, ((exp(exp(u))/w) - log(v))]",
+  "aggregate_metrics": {
+    "n": 10,
+    "avg_broad_minus_baseline_product_head_count": -1.0,
+    "avg_broad_minus_baseline_depth": 0.9,
+    "log_count_preservation_rate_broad_vs_before": 0.7,
+    "avg_canonical_similarity_baseline": 0.7488545875379431,
+    "avg_canonical_similarity_broad": 1.0,
+    "avg_readability_baseline": 81.22,
+    "avg_readability_broad": 81.81
+  },
+  "examples": [
+    {
+      "id": 1,
+      "before": "P[alpha, P[(exp(score_i) - log(Z)), w]]",
+      "baseline": "P[alpha, P[(exp(score_i) - log(Z)), w]]",
+      "broad": "P[alpha, ((exp(exp(score_i)) / w) - log(Z))]",
+      "metrics": {
+        "product_head_count": {
+          "before": 2,
+          "baseline": 2,
+          "broad": 1
+        },
+        "log_counts": {
+          "before": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          },
+          "baseline": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          },
+          "broad": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          }
+        },
+        "expression_depth": {
+          "before": 5,
+          "baseline": 5,
+          "broad": 6
+        },
+        "canonical_endpoint_similarity": {
+          "baseline": 0.7951807228915663,
+          "broad": 1.0
+        },
+        "human_readability": {
+          "baseline": 84.45,
+          "broad": 84.9
+        }
+      }
+    },
+    {
+      "id": 2,
+      "before": "P[beta, P[(exp((score_j - log(temp))) - log(norm_j)), m]]",
+      "baseline": "P[beta, P[(exp((score_j - log(temp))) - log(norm_j)), m]]",
+      "broad": "P[beta, ((exp(exp((score_j - log(temp)))) / m) - log(norm_j))]",
+      "metrics": {
+        "product_head_count": {
+          "before": 2,
+          "baseline": 2,
+          "broad": 1
+        },
+        "log_counts": {
+          "before": {
+            "total": 2,
+            "positive": 0,
+            "negative": 2
+          },
+          "baseline": {
+            "total": 2,
+            "positive": 0,
+            "negative": 2
+          },
+          "broad": {
+            "total": 2,
+            "positive": 0,
+            "negative": 2
+          }
+        },
+        "expression_depth": {
+          "before": 7,
+          "baseline": 7,
+          "broad": 8
+        },
+        "canonical_endpoint_similarity": {
+          "baseline": 0.8571428571428571,
+          "broad": 1.0
+        },
+        "human_readability": {
+          "baseline": 79.6,
+          "broad": 80.05
+        }
+      }
+    },
+    {
+      "id": 3,
+      "before": "P[gamma, P[(exp(logit_k) - log(P[Zk, scale])), r]]",
+      "baseline": "P[gamma, P[(exp(logit_k) - log(P[Zk, scale])), r]]",
+      "broad": "P[gamma, ((exp(exp(logit_k)) / r) - log(P[Zk, scale]))]",
+      "metrics": {
+        "product_head_count": {
+          "before": 3,
+          "baseline": 3,
+          "broad": 2
+        },
+        "log_counts": {
+          "before": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          },
+          "baseline": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          },
+          "broad": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          }
+        },
+        "expression_depth": {
+          "before": 6,
+          "baseline": 6,
+          "broad": 6
+        },
+        "canonical_endpoint_similarity": {
+          "baseline": 0.8380952380952381,
+          "broad": 1.0
+        },
+        "human_readability": {
+          "baseline": 80.15,
+          "broad": 82.0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "before": "P[theta, P[(exp(score_a) - log(normalizer_a)), exp((log(p_a) - log(q_a)))]]",
+      "baseline": "P[theta, P[(exp(score_a) - log(normalizer_a)), (p_a / q_a)]]",
+      "broad": "P[theta, ((exp(exp(score_a)) / (p_a / q_a)) - log(normalizer_a))]",
+      "metrics": {
+        "product_head_count": {
+          "before": 2,
+          "baseline": 2,
+          "broad": 1
+        },
+        "log_counts": {
+          "before": {
+            "total": 3,
+            "positive": 1,
+            "negative": 2
+          },
+          "baseline": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          },
+          "broad": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          }
+        },
+        "expression_depth": {
+          "before": 6,
+          "baseline": 5,
+          "broad": 6
+        },
+        "canonical_endpoint_similarity": {
+          "baseline": 0.704,
+          "broad": 1.0
+        },
+        "human_readability": {
+          "baseline": 83.75,
+          "broad": 84.2
+        }
+      }
+    },
+    {
+      "id": 5,
+      "before": "P[eta, P[(exp((score_b - log(tau_b))) - log(normalizer_b)), exp((log(p_b) - log(q_b)))]]",
+      "baseline": "P[eta, P[(exp((score_b - log(tau_b))) - log(normalizer_b)), (p_b / q_b)]]",
+      "broad": "P[eta, ((exp(exp((score_b - log(tau_b)))) / (p_b / q_b)) - log(normalizer_b))]",
+      "metrics": {
+        "product_head_count": {
+          "before": 2,
+          "baseline": 2,
+          "broad": 1
+        },
+        "log_counts": {
+          "before": {
+            "total": 4,
+            "positive": 1,
+            "negative": 3
+          },
+          "baseline": {
+            "total": 2,
+            "positive": 0,
+            "negative": 2
+          },
+          "broad": {
+            "total": 2,
+            "positive": 0,
+            "negative": 2
+          }
+        },
+        "expression_depth": {
+          "before": 7,
+          "baseline": 7,
+          "broad": 8
+        },
+        "canonical_endpoint_similarity": {
+          "baseline": 0.7549668874172185,
+          "broad": 1.0
+        },
+        "human_readability": {
+          "baseline": 78.9,
+          "broad": 79.35
+        }
+      }
+    },
+    {
+      "id": 6,
+      "before": "P[phi, P[(exp(score_c) - log(normalizer_c)), P[kappa, rho]]]",
+      "baseline": "P[phi, P[(exp(score_c) - log(normalizer_c)), P[kappa, rho]]]",
+      "broad": "P[phi, ((exp(exp(score_c)) / P[kappa, rho]) - log(normalizer_c))]",
+      "metrics": {
+        "product_head_count": {
+          "before": 3,
+          "baseline": 3,
+          "broad": 2
+        },
+        "log_counts": {
+          "before": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          },
+          "baseline": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          },
+          "broad": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          }
+        },
+        "expression_depth": {
+          "before": 5,
+          "baseline": 5,
+          "broad": 6
+        },
+        "canonical_endpoint_similarity": {
+          "baseline": 0.672,
+          "broad": 1.0
+        },
+        "human_readability": {
+          "baseline": 81.55,
+          "broad": 82.0
+        }
+      }
+    },
+    {
+      "id": 7,
+      "before": "P[mu, P[(exp((s_d - log(tau_d))) - log(Z_d)), P[g1, g2]]]",
+      "baseline": "P[mu, P[(exp((s_d - log(tau_d))) - log(Z_d)), P[g1, g2]]]",
+      "broad": "P[mu, ((exp(exp((s_d - log(tau_d)))) / P[g1, g2]) - log(Z_d))]",
+      "metrics": {
+        "product_head_count": {
+          "before": 3,
+          "baseline": 3,
+          "broad": 2
+        },
+        "log_counts": {
+          "before": {
+            "total": 2,
+            "positive": 0,
+            "negative": 2
+          },
+          "baseline": {
+            "total": 2,
+            "positive": 0,
+            "negative": 2
+          },
+          "broad": {
+            "total": 2,
+            "positive": 0,
+            "negative": 2
+          }
+        },
+        "expression_depth": {
+          "before": 7,
+          "baseline": 7,
+          "broad": 8
+        },
+        "canonical_endpoint_similarity": {
+          "baseline": 0.7226890756302521,
+          "broad": 1.0
+        },
+        "human_readability": {
+          "baseline": 76.7,
+          "broad": 77.15
+        }
+      }
+    },
+    {
+      "id": 8,
+      "before": "P[nu, P[(exp(score_e) - log(Z_e)), (extra_e / den_e)]]",
+      "baseline": "P[nu, P[(exp(score_e) - log(Z_e)), (extra_e / den_e)]]",
+      "broad": "P[nu, ((exp(exp(score_e)) / (extra_e / den_e)) - log(Z_e))]",
+      "metrics": {
+        "product_head_count": {
+          "before": 2,
+          "baseline": 2,
+          "broad": 1
+        },
+        "log_counts": {
+          "before": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          },
+          "baseline": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          },
+          "broad": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          }
+        },
+        "expression_depth": {
+          "before": 5,
+          "baseline": 5,
+          "broad": 6
+        },
+        "canonical_endpoint_similarity": {
+          "baseline": 0.6902654867256637,
+          "broad": 1.0
+        },
+        "human_readability": {
+          "baseline": 83.75,
+          "broad": 84.2
+        }
+      }
+    },
+    {
+      "id": 9,
+      "before": "P[xi, P[(exp(score_f) - log(norm_f)), exp((log(p_f) - log(q_f)))]]",
+      "baseline": "P[xi, P[(exp(score_f) - log(norm_f)), (p_f / q_f)]]",
+      "broad": "P[xi, ((exp(exp(score_f)) / (p_f / q_f)) - log(norm_f))]",
+      "metrics": {
+        "product_head_count": {
+          "before": 2,
+          "baseline": 2,
+          "broad": 1
+        },
+        "log_counts": {
+          "before": {
+            "total": 3,
+            "positive": 1,
+            "negative": 2
+          },
+          "baseline": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          },
+          "broad": {
+            "total": 1,
+            "positive": 0,
+            "negative": 1
+          }
+        },
+        "expression_depth": {
+          "before": 6,
+          "baseline": 5,
+          "broad": 6
+        },
+        "canonical_endpoint_similarity": {
+          "baseline": 0.6542056074766355,
+          "broad": 1.0
+        },
+        "human_readability": {
+          "baseline": 83.75,
+          "broad": 84.2
+        }
+      }
+    },
+    {
+      "id": 10,
+      "before": "P[omega, P[(exp((score_g - log(temp_g))) - log(norm_g)), tail_g]]",
+      "baseline": "P[omega, P[(exp((score_g - log(temp_g))) - log(norm_g)), tail_g]]",
+      "broad": "P[omega, ((exp(exp((score_g - log(temp_g)))) / tail_g) - log(norm_g))]",
+      "metrics": {
+        "product_head_count": {
+          "before": 2,
+          "baseline": 2,
+          "broad": 1
+        },
+        "log_counts": {
+          "before": {
+            "total": 2,
+            "positive": 0,
+            "negative": 2
+          },
+          "baseline": {
+            "total": 2,
+            "positive": 0,
+            "negative": 2
+          },
+          "broad": {
+            "total": 2,
+            "positive": 0,
+            "negative": 2
+          }
+        },
+        "expression_depth": {
+          "before": 7,
+          "baseline": 7,
+          "broad": 8
+        },
+        "canonical_endpoint_similarity": {
+          "baseline": 0.8,
+          "broad": 1.0
+        },
+        "human_readability": {
+          "baseline": 79.6,
+          "broad": 80.05
+        }
+      }
+    }
+  ],
+  "caveat": "This is a synthetic symbolic stress demo and not yet a real ML benchmark."
+}

@@ -1,0 +1,83 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["af86edbc0561ea75.olean"],
+  "m": false,
+  "i": "b963cd9eecdd8f0f.ilean",
+  "c": "4b312ed05f9ef85f.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean c:\\Users\\h3art\\.elan\\toolchains\\leanprover--lean4---v4.30.0-rc2\\bin\\lean.exe C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\BroadLawKernel.lean -o C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean\\BroadLawKernel.olean -i C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean\\BroadLawKernel.ilean -c C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\ir\\BroadLawKernel.c --setup C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\ir\\BroadLawKernel.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "BroadLawKernel.lean:148:6: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:182:14: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:189:48: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:191:55: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:208:24: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:226:24: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:244:24: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:295:24: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:314:24: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:333:24: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:352:24: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:376:46: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:382:22: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:388:22: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:394:22: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "BroadLawKernel.lean:358:5: unused variable `hshape`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"}],
+ "inputs":
+ [["BroadLawKernel:deps",
+   [["deps",
+     [["broadlaw_mechanization/BroadlawMechanization:extraDep",
+       [["@broadlaw_mechanization:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["EmpiricalCertificateData transitive imports (legacy)",
+         "00000000000006bb"],
+        ["EmpiricalCertificateData:importAllArts", "a1a8c8c90bd73c94"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.30.0, commit 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc",
+   "2c8d2623007dfc36"],
+  ["C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\BroadLawKernel.lean",
+   "d0ef2ea7c925db23"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: BroadLawKernel", "b48d48ac6971ffcd"],
+  ["Package.id?: (some broadlaw_mechanization)", "2e50cf1055b6348e"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "22bb95a7cf16f573"}

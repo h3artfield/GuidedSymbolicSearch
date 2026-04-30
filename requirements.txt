@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+sympy
+scikit-learn
+chromadb
+sentence-transformers
+torch

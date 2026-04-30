@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-04-24T03:39:48.142037+00:00",
+  "certificate_path": "C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\certificates\\broadlaw_empirical_certificate.json",
+  "outputs": {
+    "lean_data_path": "C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\EmpiricalCertificateData.lean",
+    "audit_log_path": "C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\certificates\\broadlaw_empirical_audit_log.json",
+    "lean_data_sha256": "8e14fc201ab6391d3476a30e44c77f7c7a8266e89f528b8ba6778efc06eeb301"
+  },
+  "hash_checks": {
+    "proof_json": {
+      "path": "C:\\Users\\h3art\\Downloads\\heartfield_phase2_rebuilt\\rag_exports\\broad_law_proof_development_note.json",
+      "expected_sha256": "679cc29c0be495b8e178a765f23abfd83249128d49df8bfb9aebf02d2175e7df",
+      "actual_sha256": "679cc29c0be495b8e178a765f23abfd83249128d49df8bfb9aebf02d2175e7df",
+      "match": true
+    },
+    "transitions_csv": {
+      "path": "C:\\Users\\h3art\\Downloads\\heartfield_phase2_rebuilt\\transitions_phase2.csv",
+      "expected_sha256": "2e2b02cb8a0abd9271fb7be1e42cc36339693b05338fc9212d5cde3ab93228a2",
+      "actual_sha256": "2e2b02cb8a0abd9271fb7be1e42cc36339693b05338fc9212d5cde3ab93228a2",
+      "match": true
+    },
+    "stripes_csv": {
+      "path": "C:\\Users\\h3art\\Downloads\\heartfield_phase2_rebuilt\\stripes_phase2.csv",
+      "expected_sha256": "e36877491818ee43f039f9aa822cc7e5a90832a13c4de6ccfda9aee1684ce426",
+      "actual_sha256": "e36877491818ee43f039f9aa822cc7e5a90832a13c4de6ccfda9aee1684ce426",
+      "match": true
+    }
+  },
+  "proof_json_checks": {
+    "admissible_domain_n": {
+      "expected": 92983,
+      "actual": 92983,
+      "match": true
+    },
+    "A1_missing_counterexamples_n": {
+      "expected": 11849,
+      "actual": 11849,
+      "match": true
+    },
+    "A4_missing_counterexamples_n": {
+      "expected": 67439,
+      "actual": 67439,
+      "match": true
+    },
+    "sigma_alpha_samples_n": {
+      "expected": 20,
+      "actual": 20,
+      "match": true
+    }
+  },
+  "mixed_support_check": {
+    "expected": {
+      "bnb_total": 33188,
+      "bnb_preserve": 10707,
+      "bnnb_total": 94926,
+      "bnnb_preserve": 9965
+    },
+    "actual": {
+      "bnb_total": 33188,
+      "bnb_preserve": 10707,
+      "bnnb_total": 94926,
+      "bnnb_preserve": 9965
+    },
+    "match": true
+  },
+  "witness_checks": {
+    "lemma11": {
+      "transition_id": "transition_d7272cb45748b8673a546b4d1b3211d878ff38532213e77d8ea7b0fa5a3fd274",
+      "exists_in_dataset": true,
+      "field_checks": {
+        "src_prod_root": {
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        "dst_prod_root": {
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        "dlayer": {
+          "expected": 0,
+          "actual": 0,
+          "match": true
+        },
+        "dhp": {
+          "expected": 0,
+          "actual": 0,
+          "match": true
+        },
+        "dlt": {
+          "expected": 0,
+          "actual": 0,
+          "match": true
+        },
+        "dlp": {
+          "expected": 0,
+          "actual": 0,
+          "match": true
+        },
+        "dln": {
+          "expected": 0,
+          "actual": 0,
+          "match": true
+        }
+      },
+      "all_fields_match": true
+    },
+    "lemma12": {
+      "transition_id": "transition_314e7f1c67601cb2e211efb3b4860edd8a998b72637e3724d9dcd84d65739a72",
+      "exists_in_dataset": true,
+      "field_checks": {
+        "src_prod_root": {
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        "dst_prod_root": {
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        "dlayer": {
+          "expected": 0,
+          "actual": 0,
+          "match": true
+        },
+        "dhp": {
+          "expected": -1,
+          "actual": -1,
+          "match": true
+        },
+        "dlt": {
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        "dlp": {
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        "dln": {
+          "expected": 0,
+          "actual": 0,
+          "match": true
+        }
+      },
+      "all_fields_match": true
+    }
+  },
+  "overall_pass": true
+}

@@ -1,0 +1,44 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["d48d3866efc20510.olean"],
+  "m": false,
+  "i": "4a656fb8570aa658.ilean",
+  "c": "d24785dd88417b50.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean c:\\Users\\h3art\\.elan\\toolchains\\leanprover--lean4---v4.30.0-rc2\\bin\\lean.exe C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\RewriteSemanticsExpMinusLog.lean -o C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean\\RewriteSemanticsExpMinusLog.olean -i C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean\\RewriteSemanticsExpMinusLog.ilean -c C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\ir\\RewriteSemanticsExpMinusLog.c --setup C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\ir\\RewriteSemanticsExpMinusLog.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "RewriteSemanticsExpMinusLog.lean:63:6: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "RewriteSemanticsExpMinusLog.lean:66:36: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "RewriteSemanticsExpMinusLog.lean:70:12: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "RewriteSemanticsExpMinusLog.lean:76:21: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"}],
+ "inputs":
+ [["RewriteSemanticsExpMinusLog:deps",
+   [["deps",
+     [["broadlaw_mechanization/BroadlawMechanization:extraDep",
+       [["@broadlaw_mechanization:extraDep", "00000000000006bb"]]],
+      ["imports", "00000000000006bb"]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.30.0, commit 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc",
+   "2c8d2623007dfc36"],
+  ["C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\RewriteSemanticsExpMinusLog.lean",
+   "ade4504d146aefb3"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: RewriteSemanticsExpMinusLog", "03be4d7e7dbcb59d"],
+  ["Package.id?: (some broadlaw_mechanization)", "2e50cf1055b6348e"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "c637a2b7274b54c2"}

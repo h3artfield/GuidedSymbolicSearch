@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "proof_json": {
+      "path": "C:\\Users\\h3art\\Downloads\\heartfield_phase2_rebuilt\\rag_exports\\broad_law_proof_development_note.json",
+      "sha256": "679cc29c0be495b8e178a765f23abfd83249128d49df8bfb9aebf02d2175e7df"
+    },
+    "transitions_csv": {
+      "path": "C:\\Users\\h3art\\Downloads\\heartfield_phase2_rebuilt\\transitions_phase2.csv",
+      "sha256": "2e2b02cb8a0abd9271fb7be1e42cc36339693b05338fc9212d5cde3ab93228a2"
+    },
+    "stripes_csv": {
+      "path": "C:\\Users\\h3art\\Downloads\\heartfield_phase2_rebuilt\\stripes_phase2.csv",
+      "sha256": "e36877491818ee43f039f9aa822cc7e5a90832a13c4de6ccfda9aee1684ce426"
+    }
+  },
+  "facts": {
+    "lemma11_counts": {
+      "admissible_domain_n": 92983,
+      "counterexamples_n": 11849
+    },
+    "lemma12_counts": {
+      "counterexamples_n": 67439
+    },
+    "sigma_alpha_sample_closure": {
+      "samples_n": 20
+    },
+    "mixed_support": {
+      "bnb_total": 33188,
+      "bnb_preserve": 10707,
+      "bnnb_total": 94926,
+      "bnnb_preserve": 9965
+    }
+  },
+  "witnesses": {
+    "lemma11": {
+      "transition_id": "transition_d7272cb45748b8673a546b4d1b3211d878ff38532213e77d8ea7b0fa5a3fd274",
+      "src_prod_root": true,
+      "dst_prod_root": true,
+      "dlayer": 0,
+      "dhp": 0,
+      "dlt": 0,
+      "dlp": 0,
+      "dln": 0
+    },
+    "lemma12": {
+      "transition_id": "transition_314e7f1c67601cb2e211efb3b4860edd8a998b72637e3724d9dcd84d65739a72",
+      "src_prod_root": true,
+      "dst_prod_root": true,
+      "dlayer": 0,
+      "dhp": -1,
+      "dlt": 1,
+      "dlp": 1,
+      "dln": 0
+    }
+  }
+}

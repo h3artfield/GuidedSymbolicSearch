@@ -1,0 +1,19 @@
+{"plugins": [],
+ "package": "broadlaw_mechanization",
+ "options": {},
+ "name": "BroadlawMechanization",
+ "isModule": false,
+ "importArts":
+ {"RewriteSpaceGeometryStubs":
+  ["C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean\\RewriteSpaceGeometryStubs.olean"],
+  "RewriteSemanticsExpMinusLog":
+  ["C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean\\RewriteSemanticsExpMinusLog.olean"],
+  "EmpiricalCertificateData":
+  ["C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean\\EmpiricalCertificateData.olean"],
+  "EMLBasinLedgerData":
+  ["C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean\\EMLBasinLedgerData.olean"],
+  "CertificateConsistency":
+  ["C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean\\CertificateConsistency.olean"],
+  "BroadLawKernel":
+  ["C:\\Users\\h3art\\PycharmProjects\\MATHRAG\\mechanization\\.lake\\build\\lib\\lean\\BroadLawKernel.olean"]},
+ "dynlibs": []}
